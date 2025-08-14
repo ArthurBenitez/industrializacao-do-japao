@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industrialização no Japão</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page {
+            display: none;
+        }
+        .active-page {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #dc2626;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .active-nav::after {
+            width: 100%;
+        }
+        .japan-flag-bg {
+            background: linear-gradient(180deg, #ffffff 50%, #bc002d 50%);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <div class="japan-flag-bg w-12 h-12 rounded-full flex items-center justify-center shadow-md mr-4">
+                        <div class="w-8 h-8 bg-red-600 rounded-full"></div>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gray-800">Industrialização Japonesa</h1>
+                </div>
+                <nav class="flex space-x-1 md:space-x-6 overflow-x-auto py-2 w-full md:w-auto">
+                    <a href="#" class="nav-link px-3 py-2 text-gray-700 hover:text-red-600 transition" onclick="showPage('contexto')">Contexto</a>
+                    <a href="#" class="nav-link px-3 py-2 text-gray-700 hover:text-red-600 transition" onclick="showPage('modelo')">Modelo</a>
+                    <a href="#" class="nav-link px-3 py-2 text-gray-700 hover:text-red-600 transition" onclick="showPage('regioes')">Regiões</a>
+                    <a href="#" class="nav-link px-3 py-2 text-gray-700 hover:text-red-600 transition" onclick="showPage('setores')">Setores</a>
+                    <a href="#" class="nav-link px-3 py-2 text-gray-700 hover:text-red-600 transition" onclick="showPage('recursos')">Recursos</a>
+                    <a href="#" class="nav-link px-3 py-2 text-gray-700 hover:text-red-600 transition" onclick="showPage('mao-de-obra')">Mão de Obra</a>
+                    <a href="#" class="nav-link px-3 py-2 text-gray-700 hover:text-red-600 transition" onclick="showPage('transformacao')">Transformação</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section id="hero" class="page active-page mb-12">
+            <div class="bg-red-50 rounded-xl p-8 md:p-12 shadow-lg">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">A Industrialização do Japão</h1>
+                        <p class="text-lg text-gray-700 mb-6">Da Restauração Meiji aos desafios do século XXI, explore a extraordinária jornada industrial do Japão que transformou uma nação feudal em potência econômica global.</p>
+                        <button onclick="showPage('contexto')" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-3 px-6 rounded-lg transition duration-300 shadow-md">
+                            Começar Jornada <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                    <div class="md:w-1/2">
+                        <img src="https://images.unsplash.com/photo-1492571350019-22de08371fd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Tóquio moderna" class="w-full rounded-xl shadow-xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contexto Histórico -->
+        <section id="contexto" class="page">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="bg-red-600 py-4 px-6">
+                    <h2 class="text-2xl font-bold text-white">Contexto Histórico da Industrialização</h2>
+                </div>
+                <div class="p-6">
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">A Restauração Meiji (1868)</h3>
+                        <p class="text-gray-700 mb-4">A industrialização japonesa começou efetivamente com a Restauração Meiji em 1868, quando o país abandonou o sistema feudal e iniciou um processo acelerado de modernização para competir com as potências ocidentais.</p>
+                        <div class="bg-gray-100 p-4 rounded-lg mb-4">
+                            <p class="text-gray-700 italic">"O Japão deve buscar conhecimento em todo o mundo para fortalecer os fundamentos do domínio imperial." - Carta de Juramento de 1868</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Fases da Industrialização</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">1868-1912</h4>
+                                <p class="text-gray-700">Modernização inicial com foco em indústrias leves como têxteis e infraestrutura básica.</p>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">1912-1945</h4>
+                                <p class="text-gray-700">Expansão para indústrias pesadas e militarização, culminando na Segunda Guerra Mundial.</p>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">1945-Presente</h4>
+                                <p class="text-gray-700">Reconstrução pós-guerra e ascensão como potência tecnológica e exportadora.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Fatores Chave</h3>
+                        <ul class="list-disc pl-6 text-gray-700 space-y-2">
+                            <li>Investimento massivo em educação e capacitação técnica</li>
+                            <li>Adoção e adaptação de tecnologias ocidentais</li>
+                            <li>Forte intervenção estatal na economia</li>
+                            <li>Desenvolvimento de infraestrutura nacional</li>
+                            <li>Cooperação entre governo e grandes conglomerados (zaibatsu)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="flex justify-center mt-8">
+                        <button onclick="showPage('modelo')" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            Próximo: Modelo Industrial <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modelo Industrial -->
+        <section id="modelo" class="page">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="bg-red-600 py-4 px-6">
+                    <h2 class="text-2xl font-bold text-white">Modelo Industrial Japonês</h2>
+                </div>
+                <div class="p-6">
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Características do Modelo</h3>
+                        <p class="text-gray-700 mb-4">O Japão desenvolveu um modelo industrial único que combinou elementos ocidentais com práticas tradicionais japonesas, resultando em um sistema altamente eficiente e competitivo.</p>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2"><i class="fas fa-industry mr-2"></i>Keiretsu</h4>
+                                <p class="text-gray-700">Redes de empresas interligadas por participações acionárias e relações comerciais, sucedendo os zaibatsu pré-guerra.</p>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2"><i class="fas fa-handshake mr-2"></i>Governo-Industria</h4>
+                                <p class="text-gray-700">Forte colaboração entre MITI (Ministério do Comércio e Indústria) e setor privado para direcionar o desenvolvimento industrial.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Sistemas de Produção</h3>
+                        <div class="bg-gray-100 p-4 rounded-lg mb-4">
+                            <h4 class="font-bold text-gray-800 mb-2">Toyotismo</h4>
+                            <p class="text-gray-700 mb-2">Sistema de produção desenvolvido pela Toyota que revolucionou a manufatura global:</p>
+                            <ul class="list-disc pl-6 text-gray-700 space-y-1">
+                                <li>Produção "just-in-time" para minimizar estoques - produzir exatamente de acordo com a demanda</li>
+                                <li>Automatização com toque humano (jidoka)</li>
+                                <li>Melhoria contínua (kaizen)</li>
+                                <li>Envolvimento dos trabalhadores na solução de problemas</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Vantagens Competitivas</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="flex items-start">
+                                <div class="bg-red-600 text-white p-2 rounded-full mr-3">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <p class="text-gray-700">Alta qualidade e confiabilidade dos produtos</p>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-red-600 text-white p-2 rounded-full mr-3">
+                                    <i class="fas fa-cogs"></i>
+                                </div>
+                                <p class="text-gray-700">Eficiência operacional e redução de desperdícios</p>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-red-600 text-white p-2 rounded-full mr-3">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <p class="text-gray-700">Lealdade e comprometimento dos funcionários</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between mt-8">
+                        <button onclick="showPage('contexto')" class="bg-gray-300 hover:bg-gray-400 text-gray-800 font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            <i class="fas fa-arrow-left mr-2"></i> Anterior
+                        </button>
+                        <button onclick="showPage('regioes')" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            Próximo: Regiões Industriais <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Regiões Industriais -->
+        <section id="regioes" class="page">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="bg-red-600 py-4 px-6">
+                    <h2 class="text-2xl font-bold text-white">Principais Regiões Industriais</h2>
+                </div>
+                <div class="p-6">
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">O Cinturão Industrial do Pacífico</h3>
+                        <p class="text-gray-700 mb-4">A maior parte da indústria japonesa está concentrada em uma faixa litorânea que vai de Tóquio a Fukuoka, conhecida como Cinturão Industrial do Pacífico ou Tokaido Megalopolis.</p>
+                        
+                        <div class="bg-gray-100 p-4 rounded-lg mb-6">
+                            <img src="https://marcosbau.files.wordpress.com/2011/08/japao.png" style="height: 400px; width: 500px;" alt="Mapa das regiões industriais japonesas" class="w-full rounded-lg border border-gray-300">
+                            <p class="text-sm text-gray-600 mt-2 text-center">Mapa das principais regiões industriais do Japão</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Principais Regiões</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Região de Keihin (Tóquio)</h4>
+                                <p class="text-gray-700 mb-2">Centro financeiro e de indústrias de alta tecnologia, incluindo eletrônicos e robótica.</p>
+                                <span class="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Tecnologia</span>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Região de Hanshin (Osaka-Kobe)</h4>
+                                <p class="text-gray-700 mb-2">Tradicional centro de indústrias pesadas e químicas, além de manufatura diversificada.</p>
+                                <span class="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Pesadas</span>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Região de Chukyo (Nagoya)</h4>
+                                <p class="text-gray-700 mb-2">Coração da indústria automobilística japonesa, sede da Toyota.</p>
+                                <span class="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Automotiva</span>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Kitakyushu-Fukuoka</h4>
+                                <p class="text-gray-700 mb-2">Centro de siderurgia e indústrias relacionadas, com forte presença histórica.</p>
+                                <span class="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Siderurgia</span>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Setouchi</h4>
+                                <p class="text-gray-700 mb-2">Região com forte presença de estaleiros e indústria naval.</p>
+                                <span class="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Naval</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Descentralização Recente</h3>
+                        <p class="text-gray-700">Com o aumento dos custos nas áreas centrais e políticas governamentais de incentivo, algumas indústrias têm se deslocado para regiões como:</p>
+                        <ul class="list-disc pl-6 text-gray-700 mt-2 space-y-1">
+                            <li>Tohoku (norte de Honshu)</li>
+                            <li>Hokuriku (costa do Mar do Japão)</li>
+                            <li>Kyushu (tecnologias limpas e semicondutores)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="flex justify-between mt-8">
+                        <button onclick="showPage('modelo')" class="bg-gray-300 hover:bg-gray-400 text-gray-800 font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            <i class="fas fa-arrow-left mr-2"></i> Anterior
+                        </button>
+                        <button onclick="showPage('setores')" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            Próximo: Setores Industriais <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Setores Industriais -->
+        <section id="setores" class="page">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="bg-red-600 py-4 px-6">
+                    <h2 class="text-2xl font-bold text-white">Setores Industriais Predominantes</h2>
+                </div>
+                <div class="p-6">
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Evolução dos Setores</h3>
+                        <p class="text-gray-700 mb-4">A estrutura industrial japonesa passou por significativas transformações ao longo do século XX e início do XXI, com mudanças na importância relativa de diferentes setores.</p>
+                        
+                        <div class="bg-gray-100 p-4 rounded-lg mb-6">
+                            <div class="overflow-x-auto">
+                                <table class="min-w-full bg-white">
+                                    <thead>
+                                        <tr class="bg-red-600 text-white">
+                                            <th class="py-2 px-4 text-left">Período</th>
+                                            <th class="py-2 px-4 text-left">Setor Primário</th>
+                                            <th class="py-2 px-4 text-left">Setor Secundário</th>
+                                            <th class="py-2 px-4 text-left">Setor Terciário</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="border-b border-gray-200">
+                                            <td class="py-2 px-4">1920</td>
+                                            <td class="py-2 px-4">34%</td>
+                                            <td class="py-2 px-4">26%</td>
+                                            <td class="py-2 px-4">40%</td>
+                                        </tr>
+                                        <tr class="border-b border-gray-200 bg-red-50">
+                                            <td class="py-2 px-4">1960</td>
+                                            <td class="py-2 px-4">13%</td>
+                                            <td class="py-2 px-4">45%</td>
+                                            <td class="py-2 px-4">42%</td>
+                                        </tr>
+                                        <tr class="border-b border-gray-200">
+                                            <td class="py-2 px-4">2000</td>
+                                            <td class="py-2 px-4">2%</td>
+                                            <td class="py-2 px-4">30%</td>
+                                            <td class="py-2 px-4">68%</td>
+                                        </tr>
+                                        <tr class="bg-red-50">
+                                            <td class="py-2 px-4">2020</td>
+                                            <td class="py-2 px-4">1%</td>
+                                            <td class="py-2 px-4">24%</td>
+                                            <td class="py-2 px-4">75%</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p class="text-sm text-gray-600 mt-2">Distribuição percentual da força de trabalho por setores econômicos</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Principais Setores Atuais</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <div class="flex items-center mb-2">
+                                    <div class="bg-red-600 text-white p-2 rounded-full mr-3">
+                                        <i class="fas fa-car"></i>
+                                    </div>
+                                    <h4 class="font-bold text-gray-800">Automotivo</h4>
+                                </div>
+                                <p class="text-gray-700 mb-2">O Japão é o terceiro maior produtor de veículos do mundo, com marcas como Toyota, Honda, Nissan e Subaru.</p>
+                                <div class="bg-white p-2 rounded text-sm">
+                                    <span class="font-semibold">Fato recente:</span> Transição para veículos elétricos e autônomos.
+                                </div>
+                            </div>
+                            
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <div class="flex items-center mb-2">
+                                    <div class="bg-red-600 text-white p-2 rounded-full mr-3">
+                                        <i class="fas fa-microchip"></i>
+                                    </div>
+                                    <h4 class="font-bold text-gray-800">Eletrônicos</h4>
+                                </div>
+                                <p class="text-gray-700 mb-2">Liderança em semicondutores, robótica e equipamentos de precisão (Sony, Panasonic, Toshiba).</p>
+                                <div class="bg-white p-2 rounded text-sm">
+                                    <span class="font-semibold">Fato recente:</span> Competição com Coreia do Sul e Taiwan em chips avançados.
+                                </div>
+                            </div>
+                            
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <div class="flex items-center mb-2">
+                                    <div class="bg-red-600 text-white p-2 rounded-full mr-3">
+                                        <i class="fas fa-robot"></i>
+                                    </div>
+                                    <h4 class="font-bold text-gray-800">Robótica</h4>
+                                </div>
+                                <p class="text-gray-700 mb-2">Líder global em robótica industrial e de serviços, com empresas como Fanuc e Yaskawa.</p>
+                                <div class="bg-white p-2 rounded text-sm">
+                                    <span class="font-semibold">Fato recente:</span> Desenvolvimento de robôs para cuidados com idosos.
+                                </div>
+                            </div>
+                            
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <div class="flex items-center mb-2">
+                                    <div class="bg-red-600 text-white p-2 rounded-full mr-3">
+                                        <i class="fas fa-pills"></i>
+                                    </div>
+                                    <h4 class="font-bold text-gray-800">Farmacêutico</h4>
+                                </div>
+                                <p class="text-gray-700 mb-2">Setor em crescimento com empresas como Takeda e Daiichi Sankyo.</p>
+                                <div class="bg-white p-2 rounded text-sm">
+                                    <span class="font-semibold">Fato recente:</span> Desenvolvimento de tratamentos para doenças do envelhecimento.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between mt-8">
+                        <button onclick="showPage('regioes')" class="bg-gray-300 hover:bg-gray-400 text-gray-800 font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            <i class="fas fa-arrow-left mr-2"></i> Anterior
+                        </button>
+                        <button onclick="showPage('recursos')" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            Próximo: Recursos Naturais <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recursos Naturais e Energia -->
+        <section id="recursos" class="page">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="bg-red-600 py-4 px-6">
+                    <h2 class="text-2xl font-bold text-white">Recursos Naturais e Matriz Energética</h2>
+                </div>
+                <div class="p-6">
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Limitações de Recursos</h3>
+                        <p class="text-gray-700 mb-4">O Japão possui escassez de recursos naturais essenciais para a indústria, o que moldou profundamente sua política industrial e de comércio exterior.</p>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Recursos Ausentes</h4>
+                                <ul class="list-disc pl-6 text-gray-700 space-y-1">
+                                    <li>Petróleo (99% importado)</li>
+                                    <li>Gás natural (97% importado)</li>
+                                    <li>Minério de ferro (99% importado)</li>
+                                    <li>Carvão (94% importado)</li>
+                                </ul>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Recursos Presentes</h4>
+                                <ul class="list-disc pl-6 text-gray-700 space-y-1">
+                                    <li>Florestas (67% do território)</li>
+                                    <li>Recursos pesqueiros</li>
+                                    <li>Energia geotérmica (vulcões)</li>
+                                    <li>Terras raras no leito marinho (exploração futura)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Matriz Energética</h3>
+                        <p class="text-gray-700 mb-4">A dependência de importações energéticas levou o Japão a diversificar suas fontes e buscar eficiência energética.</p>
+                        
+                        <div class="bg-gray-100 p-4 rounded-lg mb-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <h4 class="font-semibold">Distribuição das Fontes de Energia (2022)</h4>
+                                <span class="text-sm bg-red-600 text-white px-2 py-1 rounded">Total: 1.000 TWh</span>
+                            </div>
+                            <div class="space-y-2">
+                                <div>
+                                    <div class="flex justify-between mb-1">
+                                        <span>Petróleo</span>
+                                        <span>36%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-300 rounded-full h-2.5">
+                                        <div class="bg-red-600 h-2.5 rounded-full" style="width: 36%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between mb-1">
+                                        <span>Carvão</span>
+                                        <span>27%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-300 rounded-full h-2.5">
+                                        <div class="bg-red-600 h-2.5 rounded-full" style="width: 27%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between mb-1">
+                                        <span>Gás Natural</span>
+                                        <span>21%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-300 rounded-full h-2.5">
+                                        <div class="bg-red-600 h-2.5 rounded-full" style="width: 21%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between mb-1">
+                                        <span>Nuclear</span>
+                                        <span>6%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-300 rounded-full h-2.5">
+                                        <div class="bg-red-600 h-2.5 rounded-full" style="width: 6%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between mb-1">
+                                        <span>Renováveis</span>
+                                        <span>10%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-300 rounded-full h-2.5">
+                                        <div class="bg-red-600 h-2.5 rounded-full" style="width: 10%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Estratégias Energéticas</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2"><i class="fas fa-solar-panel mr-2"></i>Energias Renováveis</h4>
+                                <p class="text-gray-700">Expansão de solar, eólica e geotérmica, com meta de 36-38% até 2030.</p>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2"><i class="fas fa-atom mr-2"></i>Energia Nuclear</h4>
+                                <p class="text-gray-700">Retomada cautelosa pós-Fukushima, com maior ênfase em segurança.</p>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2"><i class="fas fa-bolt mr-2"></i>Eficiência Energética</h4>
+                                <p class="text-gray-700">Tecnologias para reduzir consumo em indústrias, transportes e residências.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between mt-8">
+                        <button onclick="showPage('setores')" class="bg-gray-300 hover:bg-gray-400 text-gray-800 font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            <i class="fas fa-arrow-left mr-2"></i> Anterior
+                        </button>
+                        <button onclick="showPage('mao-de-obra')" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            Próximo: Mão de Obra <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mão de Obra -->
+        <section id="mao-de-obra" class="page">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="bg-red-600 py-4 px-6">
+                    <h2 class="text-2xl font-bold text-white">Mão de Obra e Relações de Trabalho</h2>
+                </div>
+                <div class="p-6">
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Características da Força de Trabalho</h3>
+                        <p class="text-gray-700 mb-4">O sistema de emprego japonês desenvolveu características únicas que contribuíram para o sucesso industrial do país, mas que enfrentam desafios na era contemporânea.</p>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Emprego Vitalício</h4>
+                                <p class="text-gray-700">Prática comum em grandes empresas, com estabilidade até a aposentadoria.</p>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Sênioridade</h4>
+                                <p class="text-gray-700">Salários e promoções baseados principalmente em tempo de serviço.</p>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Sindicatos Empresariais</h4>
+                                <p class="text-gray-700">Sindicatos por empresa (não por setor), promovendo cooperação.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Desafios Atuais</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="bg-red-600 text-white p-2 rounded-full mr-3 mt-1">
+                                    <i class="fas fa-user-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Envelhecimento Populacional</h4>
+                                    <p class="text-gray-700">Com 28% da população acima de 65 anos, há escassez de trabalhadores jovens.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-red-600 text-white p-2 rounded-full mr-3 mt-1">
+                                    <i class="fas fa-venus-mars"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Participação Feminina</h4>
+                                    <p class="text-gray-700">Apesar de avanços, mulheres ainda enfrentam teto de vidro e desigualdade salarial.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-red-600 text-white p-2 rounded-full mr-3 mt-1">
+                                    <i class="fas fa-globe-asia"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Trabalhadores Estrangeiros</h4>
+                                    <p class="text-gray-700">Políticas migratórias restritivas estão sendo revisadas para suprir déficit de mão de obra.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Estatísticas do Mercado de Trabalho</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-gray-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-gray-800 mb-2">Taxa de Desemprego</h4>
+                                <div class="flex items-end">
+                                    <span class="text-4xl font-bold text-red-600">2.6</span>
+                                    <span class="text-xl text-gray-700 ml-1">% (2023)</span>
+                                </div>
+                                <p class="text-sm text-gray-600 mt-1">Uma das mais baixas do mundo</p>
+                            </div>
+                            <div class="bg-gray-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-gray-800 mb-2">Horas Trabalhadas/Ano</h4>
+                                <div class="flex items-end">
+                                    <span class="text-4xl font-bold text-red-600">1,607</span>
+                                    <span class="text-xl text-gray-700 ml-1">horas (2022)</span>
+                                </div>
+                                <p class="text-sm text-gray-600 mt-1">Redução significativa em relação a 1990 (2,124 horas)</p>
+                            </div>
+                            <div class="bg-gray-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-gray-800 mb-2">Trabalhadores Temporários</h4>
+                                <div class="flex items-end">
+                                    <span class="text-4xl font-bold text-red-600">37</span>
+                                    <span class="text-xl text-gray-700 ml-1">% (2023)</span>
+                                </div>
+                                <p class="text-sm text-gray-600 mt-1">Aumento da precarização do trabalho</p>
+                            </div>
+                            <div class="bg-gray-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-gray-800 mb-2">Idade Média de Aposentadoria</h4>
+                                <div class="flex items-end">
+                                    <span class="text-4xl font-bold text-red-600">69</span>
+                                    <span class="text-xl text-gray-700 ml-1">anos (2023)</span>
+                                </div>
+                                <p class="text-sm text-gray-600 mt-1">Reflexo do envelhecimento populacional</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between mt-8">
+                        <button onclick="showPage('recursos')" class="bg-gray-300 hover:bg-gray-400 text-gray-800 font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            <i class="fas fa-arrow-left mr-2"></i> Anterior
+                        </button>
+                        <button onclick="showPage('transformacao')" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            Próximo: Transformação Recente <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transformação Recente -->
+        <section id="transformacao" class="page">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="bg-red-600 py-4 px-6">
+                    <h2 class="text-2xl font-bold text-white">Transformação Recente e Desafios</h2>
+                </div>
+                <div class="p-6">
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Mudanças na Economia Japonesa</h3>
+                        <p class="text-gray-700 mb-4">Nas últimas décadas, a indústria japonesa passou por significativas transformações em resposta a desafios globais e internos.</p>
+                        
+                        <div class="bg-red-50 p-4 rounded-lg mb-6">
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                <div class="border-r border-red-200 pr-4">
+                                    <h4 class="font-bold text-red-700 mb-2">1980s</h4>
+                                    <p class="text-gray-700">Ápice da competitividade japonesa, com superávits comerciais recordes.</p>
+                                </div>
+                                <div class="border-r border-red-200 pr-4">
+                                    <h4 class="font-bold text-red-700 mb-2">1990s</h4>
+                                    <p class="text-gray-700">Estagnação econômica após o estouro da bolha imobiliária ("Década Perdida").</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-red-700 mb-2">2000s-Presente</h4>
+                                    <p class="text-gray-700">Reestruturação industrial e busca por novos motores de crescimento.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Principais Desafios</h3>
+                        <div class="space-y-6">
+                            <div class="flex flex-col md:flex-row">
+                                <div class="md:w-1/3 mb-4 md:mb-0">
+                                    <h4 class="font-bold text-red-700">Concorrência Asiática</h4>
+                                </div>
+                                <div class="md:w-2/3">
+                                    <p class="text-gray-700">Coreia do Sul, China e Taiwan emergiram como fortes competidores em setores onde o Japão era dominante, como eletrônicos e automóveis.</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col md:flex-row">
+                                <div class="md:w-1/3 mb-4 md:mb-0">
+                                    <h4 class="font-bold text-red-700">Demografia</h4>
+                                </div>
+                                <div class="md:w-2/3">
+                                    <p class="text-gray-700">População em declínio e envelhecimento pressionam o sistema previdenciário e reduzem o mercado consumidor interno.</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col md:flex-row">
+                                <div class="md:w-1/3 mb-4 md:mb-0">
+                                    <h4 class="font-bold text-red-700">Dívida Pública</h4>
+                                </div>
+                                <div class="md:w-2/3">
+                                    <p class="text-gray-700">Com mais de 260% do PIB, é a maior do mundo desenvolvido, limitando políticas fiscais expansionistas.</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col md:flex-row">
+                                <div class="md:w-1/3 mb-4 md:mb-0">
+                                    <h4 class="font-bold text-red-700">Inovação Disruptiva</h4>
+                                </div>
+                                <div class="md:w-2/3">
+                                    <p class="text-gray-700">Dificuldade em acompanhar o ritmo de inovação de empresas americanas e chinesas em áreas como TI e inteligência artificial.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Estratégias para o Futuro</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Society 5.0</h4>
+                                <p class="text-gray-700">Iniciativa para integrar tecnologias digitais e físicas em todas as áreas da sociedade.</p>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Indústria Verde</h4>
+                                <p class="text-gray-700">Investimento em tecnologias limpas e energia renovável para alcançar neutralidade carbônica até 2050.</p>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Reforma Trabalhista</h4>
+                                <p class="text-gray-700">Flexibilização do sistema de emprego vitalício e promoção de maior diversidade no mercado de trabalho.</p>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg shadow">
+                                <h4 class="font-bold text-red-700 mb-2">Expansão Global</h4>
+                                <p class="text-gray-700">Maior presença internacional através de parcerias estratégicas e investimentos no exterior.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between mt-8">
+                        <button onclick="showPage('mao-de-obra')" class="bg-gray-300 hover:bg-gray-400 text-gray-800 font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            <i class="fas fa-arrow-left mr-2"></i> Anterior
+                        </button>
+                        <button onclick="showPage('hero')" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-6 rounded-lg transition duration-300 shadow-md">
+                            Voltar ao Início <i class="fas fa-home ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h2 class="text-xl font-bold">Industrialização Japonesa</h2>
+                    <p class="text-gray-400 mt-2">Explorando a jornada econômica do Japão</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-facebook text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-linkedin text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Industrialização Japonesa. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Function to show selected page and hide others
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => {
+                page.classList.remove('active-page');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active-page');
+            
+            // Update active nav link
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('active-nav');
+                if (link.textContent.trim().toLowerCase() === pageId.replace('-', ' ')) {
+                    link.classList.add('active-nav');
+                } else if (pageId === 'contexto' && link.textContent.trim().toLowerCase() === 'contexto') {
+                    link.classList.add('active-nav');
+                } else if (pageId === 'modelo' && link.textContent.trim().toLowerCase() === 'modelo') {
+                    link.classList.add('active-nav');
+                } else if (pageId === 'regioes' && link.textContent.trim().toLowerCase() === 'regiões') {
+                    link.classList.add('active-nav');
+                } else if (pageId === 'setores' && link.textContent.trim().toLowerCase() === 'setores') {
+                    link.classList.add('active-nav');
+                } else if (pageId === 'recursos' && link.textContent.trim().toLowerCase() === 'recursos') {
+                    link.classList.add('active-nav');
+                } else if (pageId === 'mao-de-obra' && link.textContent.trim().toLowerCase() === 'mão de obra') {
+                    link.classList.add('active-nav');
+                } else if (pageId === 'transformacao' && link.textContent.trim().toLowerCase() === 'transformação') {
+                    link.classList.add('active-nav');
+                } else if (pageId === 'hero') {
+                    // No active nav for hero
+                }
+            });
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+        
+        // Initialize - show hero page
+        document.addEventListener('DOMContentLoaded', function() {
+            showPage('hero');
+        });
+    </script>
+</body>
+</html>
